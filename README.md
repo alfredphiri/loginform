@@ -1,6 +1,6 @@
 # GAP Theme Login Form for Laravel
 
-This project contains a stunning, premium login form following the GAP theme aesthetics (clean corporate navy, modern vibrant accents, glassmorphism, and smooth micro-animations). It includes both a static HTML demo and the complete set of Laravel files necessary to integrate into a real Laravel environment.
+This project contains a stunning, premium login form following the GAP theme.
 
 ## 1. Visual Design Demo (No PHP required)
 Since this repository only contains the UI and structural components, you can experience the design beautifully rendered right now by opening the static HTML demo.
