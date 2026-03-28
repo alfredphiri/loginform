@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GAP Theme - Premium Login</title>
+    <!-- Modern Typography: Outfit -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;800&display=swap" rel="stylesheet">
+    <!-- Premium GAP Theme CSS -->
+    <link rel="stylesheet" href="./public/css/gap-theme.css">
+    <!-- Load FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+      /* Fallback alert for demo purposes */
+      .gap-alert {
+          display: none;
+      }
+      .gap-alert.show {
+          display: block;
+      }
+      .gap-alert-danger {
+          background-color: #FEF2F2;
+          border-left: 4px solid var(--gap-danger);
+          color: #B91C1C;
+          padding: 0.75rem 1rem;
+          border-radius: 6px;
+          font-size: 0.85rem;
+          margin-bottom: 1.5rem;
+          animation: fadeIn 0.3s ease;
+      }
+      .gap-alert-danger ul { margin-left: 1.2rem; margin-top: 0.25rem; }
+    </style>
+</head>
+<body>
+
+    <div class="gap-login-container">
+        
+        <!-- Brand Header -->
+        <div class="gap-brand">
+            <h1>GAP<span>.</span></h1>
+            <p>Welcome back to the ecosystem.</p>
+        </div>
+
+        <!-- HTML Demo Alert -->
+        <div class="gap-alert gap-alert-danger" id="demoAlert">
+            <div><strong><i class="fa-solid fa-triangle-exclamation"></i> Whoops! System error:</strong></div>
+            <ul>
+                <li>Please enter a valid email address.</li>
+            </ul>
+        </div>
+
+        <!-- HTML Form Setup for Demo -->
+        <form id="demoForm" action="#" onsubmit="handleDemoSubmit(event);" class="gap-form">
+
+            <!-- Email Input -->
+            <div class="gap-form-group">
+                <label for="email" class="gap-label">Email Address</label>
+                <input 
+                    type="email" 
+                    id="email" 
+                    name="email" 
+                    class="gap-input" 
+                    placeholder="user@example.com"
+                    required 
+                    autofocus 
+                    autocomplete="username"
+                >
+            </div>
+
+            <!-- Password Input -->
+            <div class="gap-form-group">
+                <label for="password" class="gap-label">Password</label>
+                <input 
+                    type="password" 
+                    id="password" 
+                    name="password" 
+                    class="gap-input" 
+                    placeholder="••••••••"
+                    required 
+                    autocomplete="current-password"
+                >
+            </div>
+
+            <!-- Options Row (Remember Me & Forgot Password) -->
+            <div class="gap-options">
+                <label for="remember_me" class="gap-checkbox">
+                    <input id="remember_me" type="checkbox" name="remember">
+                    <span>Remember me</span>
+                </label>
+                
+                <a href="#" class="gap-link">Forgot Password?</a>
+            </div>
+
+            <!-- Submit Button -->
+            <button type="submit" class="gap-btn">
+                <i class="fa-solid fa-arrow-right-to-bracket"></i> Sign In
+            </button>
+        </form>
+
+        <div class="gap-footer">
+            Don't have an account? 
+            <a href="#" class="gap-link">Create one</a>
+        </div>
+    </div>
+
+    <script>
+        function handleDemoSubmit(event) {
+            event.preventDefault();
+            // Just simulate an error effect since there is no backend 
+            const email = document.getElementById('email').value;
+            const alertBox = document.getElementById('demoAlert');
+            
+            if(!email.includes('@')) {
+                alertBox.classList.add('show');
+            } else {
+                alertBox.classList.remove('show');
+                alert("This is just a local HTML demo. To test the real Laravel login, move the files to a Laravel project with PHP installed!");
+            }
+        }
+    </script>
+</body>
+</html>
