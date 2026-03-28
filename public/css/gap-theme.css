@@ -270,3 +270,45 @@ body::after {
 .gap-input:focus + .gap-input-icon {
   color: var(--gap-accent);
 }
+
+/* Responsive Design */
+@media (max-width: 480px) {
+  .gap-login-container {
+    padding: 2.5rem 1.75rem;
+    width: 90%;
+    margin: 0 auto;
+  }
+
+  .gap-brand h1 {
+    font-size: 2rem;
+  }
+
+  .gap-brand p {
+    font-size: 0.9rem;
+  }
+
+  .gap-options {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 380px) {
+  .gap-login-container {
+    padding: 2rem 1.25rem;
+    width: 95%;
+  }
+
+  .gap-brand h1 {
+    font-size: 1.75rem;
+  }
+
+  .gap-input {
+    padding: 0.75rem 0.85rem;
+  }
+  
+  .gap-btn {
+    padding: 0.8rem;
+  }
+}
